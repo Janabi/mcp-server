@@ -1,0 +1,26 @@
+{
+    "mcpServers": {
+        "mcp-compass": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@liuyoshio/mcp-compass"
+            ]
+        },
+        "mcp-AXBV-server": {
+            "command": "tsx",
+            "args": [
+                "./typescript/src/Server.ts"
+            ]
+        },
+        "mcp-AXBV-server-python": {
+            "command": "uv",
+            "args": [
+                "run",
+                "--directory",
+                "./python",
+                "server.py"
+            ]
+        }
+    }
+}
