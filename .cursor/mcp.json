@@ -21,6 +21,21 @@
                 "./python",
                 "server.py"
             ]
+        },
+        "mcp-transport-py": {
+            "command": "uv",
+            "args": [
+                "run",
+                "--directory",
+                "./mcp-transport-py",
+                "main_stdio.py"
+            ]
+        },
+        "mcp-transport-ts": {
+            "url": "http://localhost:4000/mcp"
+        },
+        "mcp-transport-py-http": {
+            "url": "http://127.0.0.1:8000/mcp"
         }
     }
 }
